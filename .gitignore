@@ -1,0 +1,21 @@
+# Sistema
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Entorno local
+.env
+.env.*
+*.log
+.cache/
+node_modules/
