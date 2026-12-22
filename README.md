@@ -2,6 +2,8 @@
 
 Landing estática de **Wake Residences** (Wake BioHotel, Medellín). `index.html` está en la raíz y se puede servir tal cual o publicar con GitHub Pages.
 
+El dossier comercial corregido para agencias está en `Wake_Residences_Dossier_Agencias_2027.pdf`.
+
 ## Estructura
 
 ```
