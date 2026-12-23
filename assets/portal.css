@@ -200,3 +200,14 @@ footer img{height:30px;width:auto}footer .fl{display:flex;gap:22px;flex-wrap:wra
 /* ---------- v7 ---------- */
 .cond{font-size:13.5px;color:var(--olive)}.dsec .cond{margin-top:12px}
 .ok{margin-top:16px;font-size:15px;display:flex;gap:10px;align-items:flex-start}.ok .ic{color:var(--olive);flex:none;margin-top:3px}
+
+/* video en la galeria (primera pieza) */
+.gal figure.gv{background:var(--ink)}
+.gal .gvid{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.gal .gvc{position:absolute;right:12px;bottom:12px;display:flex;gap:6px;z-index:2}
+.gal .gvb{width:34px;height:34px;border-radius:999px;border:1px solid rgba(241,240,235,.55);background:rgba(41,36,28,.42);color:#F1F0EB;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:background .2s}
+.gal .gvb:hover{background:rgba(41,36,28,.7)}
+.gal .gvb:focus-visible{outline:2px solid #F1F0EB;outline-offset:2px}
+.gal .gvb[hidden]{display:none}
+.gal .gsnd .s-on{display:none}.gal .gsnd[aria-pressed="true"] .s-on{display:block}.gal .gsnd[aria-pressed="true"] .s-off{display:none}
+@media (max-width:767px){.gal .gvc{right:10px;bottom:10px}.gal .gvb{width:32px;height:32px}}
