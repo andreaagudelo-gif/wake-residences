@@ -133,9 +133,9 @@ footer img{height:30px;width:auto}footer .fl{display:flex;gap:22px;flex-wrap:wra
 /* unit detail */
 .crumb{font-size:13px;color:var(--olive);padding:6px 0 18px}.crumb a{text-decoration:underline;text-underline-offset:3px}
 .dg{display:grid;grid-template-columns:1fr 380px;gap:32px;align-items:start}
-.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:260px 260px;gap:8px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .gal figure{position:relative;margin:0;border-radius:10px;overflow:hidden;background:#ccc}
-.gal figure:first-child{grid-row:1/3}.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure{height:210px}.gal figure.gv,.gal figure:first-child{grid-column:1/-1;height:440px}.gal img{width:100%;height:100%;object-fit:cover}
 .gal .more{position:absolute;inset:0;background:rgba(20,18,14,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
 .gal .rf{position:absolute;left:12px;bottom:10px;color:#fff;font-size:11px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .side{position:sticky;top:20px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:14px}
@@ -178,7 +178,7 @@ footer img{height:30px;width:auto}footer .fl{display:flex;gap:22px;flex-wrap:wra
  .form{margin-top:44px;padding:40px 0}.fw{grid-template-columns:1fr;gap:20px}.alt{display:none}.fbox{padding:18px;grid-template-columns:1fr}.fbox .full{grid-column:auto}
  footer .w{flex-direction:column;align-items:flex-start}
  .p.hm{display:none}
- .dg{gap:18px}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin:0 -18px;padding:0 18px}.gal figure{min-width:86%;height:240px;scroll-snap-align:start}.gal .more{display:none}
+ .dg{gap:18px}.gal{display:grid;grid-template-columns:1fr;overflow:visible;gap:8px;margin:0;padding:0}.gal figure{min-width:0;width:100%;height:240px}.gal figure.gv,.gal figure:first-child{height:280px}.gal .more{display:none}
  .side{padding:20px;order:-1}.side .mini{display:none}.side .btn.line{display:none}
  .dsec{padding:30px 0 0}
  body{padding-bottom:74px}
@@ -211,3 +211,13 @@ footer img{height:30px;width:auto}footer .fl{display:flex;gap:22px;flex-wrap:wra
 .gal .gvb[hidden]{display:none}
 .gal .gsnd .s-on{display:none}.gal .gsnd[aria-pressed="true"] .s-on{display:block}.gal .gsnd[aria-pressed="true"] .s-off{display:none}
 @media (max-width:767px){.gal .gvc{right:10px;bottom:10px}.gal .gvb{width:32px;height:32px}}
+
+/* notas 23 dic: selector de idioma ES/EN y rótulo de amenidad con costo adicional */
+.lang{display:inline-flex;align-items:center;gap:6px;font:400 12px/1 var(--sans);letter-spacing:.12em;color:var(--olive)}
+.lang a{color:var(--olive);padding:4px 0}
+.lang a[aria-current="page"]{color:var(--ink);font-weight:500;border-bottom:1px solid var(--ink)}
+.lang span{color:var(--sage)}
+.at figcaption small.fx{display:block;margin-top:3px;font:400 11px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#F1F0EB}
+.dsec .at{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.dsec .at{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:767px){.dsec .at{grid-template-columns:repeat(4,62%)}}
